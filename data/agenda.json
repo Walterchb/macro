@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-20T17:30:18.111899Z",
+  "fetchedAt": "2026-12-21T21:19:02.751363Z",
   "timezone": "America/Lima",
   "horizonDays": 120,
-  "windowStart": "2026-12-20",
-  "windowEnd": "2027-04-19",
+  "windowStart": "2026-12-21",
+  "windowEnd": "2027-04-20",
   "coverage": {
     "peru": {
       "events": 38,
@@ -30,10 +30,10 @@
       "region": "peru",
       "country": "Perú",
       "url": "https://www.inei.gob.pe/calendario/",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "ok",
-      "fetchedAt": "2026-12-20T17:30:18.111899Z",
-      "lastSuccessAt": "2026-12-20T17:30:18.111899Z",
+      "fetchedAt": "2026-12-21T21:19:02.751363Z",
+      "lastSuccessAt": "2026-12-21T21:19:02.751363Z",
       "message": "Calendario oficial consultado",
       "feedUrl": "https://calendar.google.com/calendar/ical/inei.servicios%40gmail.com/public/basic.ics",
       "provenance": "Calendario público incrustado por INEI en su página oficial.",
@@ -47,7 +47,7 @@
       "region": "peru",
       "country": "Perú",
       "url": "https://www.bcrp.gob.pe/politica-monetaria/notas-informativas-del-programa-monetario.html",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "unavailable",
       "fetchedAt": null,
       "lastSuccessAt": null,
@@ -63,7 +63,7 @@
       "region": "peru",
       "country": "Perú",
       "url": "https://www.bcrp.gob.pe/publicaciones/reporte-de-inflacion.html",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "unavailable",
       "fetchedAt": null,
       "lastSuccessAt": null,
@@ -79,10 +79,10 @@
       "region": "peru",
       "country": "Perú",
       "url": "https://www.gob.pe/feriados",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "ok",
-      "fetchedAt": "2026-12-20T17:30:18.111899Z",
-      "lastSuccessAt": "2026-12-20T17:30:18.111899Z",
+      "fetchedAt": "2026-12-21T21:19:02.751363Z",
+      "lastSuccessAt": "2026-12-21T21:19:02.751363Z",
       "message": "Calendario oficial consultado",
       "publishedThrough": "2026-12-25",
       "eventsInWindow": 1,
@@ -94,7 +94,7 @@
       "region": "world",
       "country": "Estados Unidos",
       "url": "https://www.bls.gov/schedule/news_release/current_year.asp",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "unavailable",
       "fetchedAt": "2026-09-22T09:44:58.821494Z",
       "lastSuccessAt": "2026-09-22T09:44:58.821494Z",
@@ -111,10 +111,10 @@
       "region": "world",
       "country": "Estados Unidos",
       "url": "https://www.bea.gov/news/schedule",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "ok",
-      "fetchedAt": "2026-12-20T17:30:18.111899Z",
-      "lastSuccessAt": "2026-12-20T17:30:18.111899Z",
+      "fetchedAt": "2026-12-21T21:19:02.751363Z",
+      "lastSuccessAt": "2026-12-21T21:19:02.751363Z",
       "message": "Calendario oficial consultado",
       "publishedThrough": "2026-12-23",
       "eventsInWindow": 2,
@@ -126,10 +126,10 @@
       "region": "world",
       "country": "Estados Unidos",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "ok",
-      "fetchedAt": "2026-12-20T17:30:18.111899Z",
-      "lastSuccessAt": "2026-12-20T17:30:18.111899Z",
+      "fetchedAt": "2026-12-21T21:19:02.751363Z",
+      "lastSuccessAt": "2026-12-21T21:19:02.751363Z",
       "message": "Calendario oficial consultado",
       "publishedThrough": "2027-11-17",
       "eventsInWindow": 2,
@@ -141,10 +141,10 @@
       "region": "world",
       "country": "Zona euro",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "ok",
-      "fetchedAt": "2026-12-20T17:30:18.111899Z",
-      "lastSuccessAt": "2026-12-20T17:30:18.111899Z",
+      "fetchedAt": "2026-12-21T21:19:02.751363Z",
+      "lastSuccessAt": "2026-12-21T21:19:02.751363Z",
       "message": "Calendario oficial consultado",
       "publishedThrough": "2028-12-07",
       "eventsInWindow": 2,
@@ -156,10 +156,10 @@
       "region": "world",
       "country": "Estados Unidos",
       "url": "https://www.newyorkfed.org/aboutthefed/holiday_schedule",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "ok",
-      "fetchedAt": "2026-12-20T17:30:18.111899Z",
-      "lastSuccessAt": "2026-12-20T17:30:18.111899Z",
+      "fetchedAt": "2026-12-21T21:19:02.751363Z",
+      "lastSuccessAt": "2026-12-21T21:19:02.751363Z",
       "message": "Calendario oficial consultado",
       "publishedThrough": "2029-12-25",
       "eventsInWindow": 4,
@@ -171,10 +171,10 @@
       "region": "world",
       "country": "Zona euro",
       "url": "https://www.ecb.europa.eu/ecb/contacts/working-hours/html/index.en.html",
-      "attemptedAt": "2026-12-20T17:30:18.111899Z",
+      "attemptedAt": "2026-12-21T21:19:02.751363Z",
       "status": "ok",
-      "fetchedAt": "2026-12-20T17:30:18.111899Z",
-      "lastSuccessAt": "2026-12-20T17:30:18.111899Z",
+      "fetchedAt": "2026-12-21T21:19:02.751363Z",
+      "lastSuccessAt": "2026-12-21T21:19:02.751363Z",
       "message": "Calendario oficial consultado",
       "publishedThrough": "2028-12-26",
       "eventsInWindow": 5,
@@ -201,7 +201,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-40ae8defb56229ea",
@@ -222,7 +222,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-23458a3bab8b6911",
@@ -243,7 +243,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-d46ed655b6856eb9",
@@ -264,7 +264,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-954e7b9518124c5e",
@@ -285,7 +285,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-6e96fdaf36719f2d",
@@ -306,7 +306,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "bea-c0876590514c54c1",
@@ -327,7 +327,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "bea-033349261be017da",
@@ -348,7 +348,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-209bc1c98b7772e7",
@@ -369,7 +369,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "peru-holidays-b641ea1d3ab34afd",
@@ -392,7 +392,7 @@
       "kind": "holiday",
       "jurisdiction": "Feriado nacional · Perú",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "us-holidays-b641ea1d3ab34afd",
@@ -415,7 +415,7 @@
       "kind": "holiday",
       "jurisdiction": "Feriado bancario · Reserva Federal",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "target-holidays-b641ea1d3ab34afd",
@@ -438,7 +438,7 @@
       "kind": "holiday",
       "jurisdiction": "Cierre TARGET · Zona euro",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "target-holidays-3b1dbf7e36b0aadf",
@@ -461,7 +461,7 @@
       "kind": "holiday",
       "jurisdiction": "Cierre TARGET · Zona euro",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-c4d0561b752ff46a",
@@ -482,7 +482,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-7f13bb5642d5550c",
@@ -503,7 +503,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-9abef7bb491c01a5",
@@ -524,7 +524,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-f097dbbd01916564",
@@ -545,7 +545,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-8250dc4c4128a275",
@@ -566,7 +566,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "us-holidays-88049bb8d49f23f6",
@@ -589,7 +589,7 @@
       "kind": "holiday",
       "jurisdiction": "Feriado bancario · Reserva Federal",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "target-holidays-88049bb8d49f23f6",
@@ -612,7 +612,7 @@
       "kind": "holiday",
       "jurisdiction": "Cierre TARGET · Zona euro",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-430adca39f0a7bf6",
@@ -633,7 +633,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-80d41d53d9a36665",
@@ -654,7 +654,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-4f37cdd5a0c2f4ca",
@@ -675,7 +675,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-93a1a827f3394b1c",
@@ -696,7 +696,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "us-holidays-602835dab31f15a2",
@@ -719,7 +719,7 @@
       "kind": "holiday",
       "jurisdiction": "Feriado bancario · Reserva Federal",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-c41b1665801dd368",
@@ -740,7 +740,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-71cb2a31384e754c",
@@ -761,7 +761,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-f3defc6bcd9aabb3",
@@ -782,7 +782,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-b9e90cfd602aaad0",
@@ -803,7 +803,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "fed-0eab6bd5c0a242d9",
@@ -824,7 +824,7 @@
       "status": "scheduled",
       "note": "Fecha publicada por la Fed; las reuniones futuras pueden ser revisadas. Hora por confirmar.",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-3f29ae22f2b0769a",
@@ -845,7 +845,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-6b9a814f9828a46f",
@@ -866,7 +866,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-2cf248b8b3bca5d2",
@@ -887,7 +887,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-2e4d0238d8104b54",
@@ -908,7 +908,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "ecb-1428da97ad5d16ca",
@@ -929,7 +929,7 @@
       "status": "scheduled",
       "note": "Último día de la reunión y rueda de prensa. Hora por confirmar.",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-a963f15c1d2f9bbf",
@@ -950,7 +950,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-9240dad874acb230",
@@ -971,7 +971,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "us-holidays-81d532c5089ccf48",
@@ -994,7 +994,7 @@
       "kind": "holiday",
       "jurisdiction": "Feriado bancario · Reserva Federal",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-f9c49ed598a8ce7e",
@@ -1015,7 +1015,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-62302ff823a380d3",
@@ -1036,7 +1036,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-485bcb7a6934c9d9",
@@ -1057,7 +1057,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-9d2d69a5d4dfe9f6",
@@ -1078,7 +1078,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-8f73397f666bdda8",
@@ -1099,7 +1099,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-c3349051fe03b468",
@@ -1120,7 +1120,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-cf94363c2abc4b4c",
@@ -1141,7 +1141,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-1ee5332c2a9bdcf3",
@@ -1162,7 +1162,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-309dba735ccbdcf2",
@@ -1183,7 +1183,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-7cfb95370694e67c",
@@ -1204,7 +1204,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "inei-e332b1ccf1be9736",
@@ -1225,7 +1225,7 @@
       "status": "scheduled",
       "note": "",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "fed-98a039bdb5a72e9c",
@@ -1246,7 +1246,7 @@
       "status": "scheduled",
       "note": "Fecha publicada por la Fed; las reuniones futuras pueden ser revisadas. Hora por confirmar.",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "ecb-d9b1f3ce31e4313e",
@@ -1267,7 +1267,7 @@
       "status": "scheduled",
       "note": "Último día de la reunión y rueda de prensa. Hora por confirmar.",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "target-holidays-ae4a8e83afaa51f3",
@@ -1290,7 +1290,7 @@
       "kind": "holiday",
       "jurisdiction": "Cierre TARGET · Zona euro",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     },
     {
       "id": "target-holidays-3573b33474741ce9",
@@ -1313,7 +1313,7 @@
       "kind": "holiday",
       "jurisdiction": "Cierre TARGET · Zona euro",
       "sourceStatus": "ok",
-      "verifiedAt": "2026-12-20T17:30:18.111899Z"
+      "verifiedAt": "2026-12-21T21:19:02.751363Z"
     }
   ],
   "note": "Fechas publicadas por las instituciones, sujetas a revisión. Sin previsiones ni consensos de mercado. Las publicaciones sin hora se muestran como fecha, sin inventar un horario."
